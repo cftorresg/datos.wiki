@@ -327,8 +327,9 @@ DIM_AEROPUERTOS DATA
 only showing top 10 rows
 
 
+FACT TABLE
 
-
+![](https://github.com/cftorresg/datos/blob/main/tabla.PNG)
 
 
 
