@@ -333,7 +333,16 @@ FACT TABLE
 
 
 
+## Pregunta 4
+## Adaptación del tablero de control creado previamente para que tome los datos de la base de datos creada y poblada.
 
 
+1. se conecta el tablero a la base de datos
+2. se genera el modelo con sus relaciones en power bi
+
+![](https://github.com/cftorresg/datos/blob/main/tablero1.PNG)
+
+
+![](https://github.com/cftorresg/datos/blob/main/tablero2.PNG)
 
 
