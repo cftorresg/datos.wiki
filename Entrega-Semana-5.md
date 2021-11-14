@@ -58,7 +58,9 @@ un nuevo análisis que podríamos es por meses el movimiento de personas y de ca
 
 [Archivo de Excel Con el analisis](https://github.com/cftorresg/datos/blob/main/Semana5AnalisisdeVuelos.xlsx)
 
+VIDEO:
 
+[VIDEO](https://www.youtube.com/watch?v=W-GVcA_1r5U)
 
 
 
